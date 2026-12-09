@@ -56,3 +56,13 @@ function reserceStringusingspreadoperator(){
 reserceStringusingspreadoperator()
 
 // functions programms
+
+{
+    Employee:[
+        {name:"John", age:30, salary:50000},
+        {name:"Jane", age:25, salary:60000},
+        {name:"Bob", age:35, salary:70000},
+        {name:"Alice", age:28, salary:55000}
+    ]
+
+}

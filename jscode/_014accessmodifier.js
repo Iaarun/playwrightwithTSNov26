@@ -31,3 +31,16 @@
   console.log( Animal1.animalname); // Output: Dog
  // console.log(Animal1.#animaltype); // Error: Private field '#animaltype' must be declared in an enclosing class
   console.log(Animal1._animalage); // Output: 5
+
+
+
+  class Dog extends Animals{
+
+  }
+
+  const dog = new Dog("Buddy", "Dog", 3);
+  dog.sound(); // Output: Buddy makes a sound.
+  dog.displayAnimalAge(); // Output: The age of Buddy is 3.
+  dog.animalname = "Max"; // Modifying public property
+  dog._animalage = 4;
+ // console.log(dog.#animaltype); // Error: Cannot access private field '#animaltype' of class 'Animals'
